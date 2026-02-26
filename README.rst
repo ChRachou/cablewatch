@@ -4,8 +4,7 @@
 
 .. after-titles
 
-.. warning:: This project in now archived on github side. New repository
-    location is https://gitlab.com/loghaan/cablewatch
+.. warning:: The original project is archived here: https://github.com/loghaan2/cablewatch
 
 
 The objective of the “cablewatch” project is to monitor the live broadcast of a French news channe
